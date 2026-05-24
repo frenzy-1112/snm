@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SNM School and Junior College | Top School in Thane | Admissions 2026-27</title>
+    
+    <meta name="description" content="Welcome to SNM School and Junior College, Thane. A legacy of excellence in education, character building, and modern learning.">
+    <link rel="icon" href="logo.jpg" type="image/jpeg">
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Playfair+Display:wght@700;900&display=swap" rel="stylesheet">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brand: {
+                            blue: '#0a1d4a',
+                            dark: '#050c1f',
+                            orange: '#f97316',
+                            cream: '#fdfdfc',
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['Plus Jakarta Sans', 'sans-serif'],
+                        serif: ['Playfair Display', 'serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        /* Modern Parallax Hero */
+        .parallax-hero {
+            background-image: linear-gradient(to bottom, rgba(10, 29, 74, 0.95), rgba(10, 29, 74, 0.6)), url('unnamed.jpg');
+            background-attachment: fixed;
+            background-position: center;
+            background-size: cover;
+        }
+        
+        /* Glassmorphism Navigation */
+        .glass-nav {
+            background: rgba(255, 255, 255, 0.85);
+            backdrop-filter: blur(25px);
+            -webkit-backdrop-filter: blur(25px);
+        }
+        
+        /* Custom Hover Underlines */
+        .nav-link { position: relative; }
+        .nav-link::after {
+            content: ''; position: absolute; width: 0; h: 2px;
+            bottom: -6px; left: 0; background-color: #f97316;
+            transition: width 0.3s ease;
+        }
+        .nav-link:hover::after { width: 100%; }
+
+        /* Gallery Transitions */
+        .gallery-item { transition: all 0.5s cubic-bezier(0.4, 0, 0.2, 1); }
+        .gallery-item.hidden { display: none; opacity: 0; transform: scale(0.9); }
+        .gallery-item:hover img { transform: scale(1.1); transition: transform 0.8s; }
+        
+        /* Pulse for conversion */
+        .cta-pulse {
+            box-shadow: 0 0 0 0 rgba(249, 115, 22, 0.7);
+            animation: pulse 2s infinite;
+        }
+        @keyframes pulse {
+            70% { box-shadow: 0 0 0 15px rgba(249, 115, 22, 0); }
+            100% { box-shadow: 0 0 0 0 rgba(249, 115, 22, 0); }
+        }
+    </style>
+</head>
+<body class="bg-brand-cream text-slate-900 overflow-x-hidden sans-serif">
+
+    <div class="bg-brand-dark text-white/80 py-3 text-xs hidden lg:block border-b border-white/5 font-medium">
+        <div class="max-w-[95rem] mx-auto px-6 flex justify-between items-center">
+            <div class="flex gap-8 items-center tracking-wide">
+                <span class="flex gap-2.5 items-center"><i data-lucide="map-pin" class="w-4 h-4 text-brand-orange"></i> 523M+RW8, Shibli Nagar, Kausa, Mumbra, Thane, Maharashtra 400612</span>
+                <span class="flex gap-2.5 items-center"><i data-lucide="phone" class="w-4 h-4 text-brand-orange hover:rotate-12 transition"></i> +91 9136733234</span>
+                <span class="flex gap-2.5 items-center"><i data-lucide="mail" class="w-4 h-4 text-brand-orange"></i> a.ajit17771@gmail.com</span>
+            </div>
+            <div class="flex gap-6 uppercase tracking-[0.2em] text-xs">
+                <span>ESTD. 2002</span>
+                <span class="text-green-400 font-bold">Admissions Open</span>
+            </div>
+        </div>
+    </div>
+
+    <nav class="glass-nav sticky top-0 z-[100] transition-all duration-300 h-28 flex items-center border-b border-slate-100">
+        <div class="max-w-[95rem] mx-auto px-6 w-full flex items-center justify-between">
+            <div class="flex items-center gap-5">
+                <img src="logo.jpg" alt="SNM Logo" class="h-20 w-20 rounded-full shadow-2xl border-4 border-white">
+                <div>
+                    <h1 class="text-3xl font-extrabold text-brand-blue tracking-tighter leading-none uppercase">SNM SCHOOL </h1>
+                    <p class="text-sm text-brand-orange font-bold uppercase tracking-[0.4em] mt-1.5">JUNIOR COLLEGE</p>
+                </div>
+            </div>
+
+            <div class="hidden lg:flex items-center gap-12 text-sm font-bold uppercase tracking-widest text-slate-700">
+                <a href="#home" class="nav-link text-brand-blue">Home</a>
+                <a href="#legacy" class="nav-link">About</a>
+                <a href="#360" class="nav-link">Virtual Tour</a>
+                <a href="#gallery" class="nav-link">Campus Gallery</a>
+                <a href="#contact" class="flex gap-3 items-center bg-brand-orange text-white px-8 py-4 rounded-xl hover:bg-black hover:-translate-y-1 transition-all duration-300 cta-pulse shadow-lg">
+                    Admission Inquiry <i data-lucide="arrow-right" class="w-5 h-5"></i>
+                </a>
+            </div>
+
+            <button class="lg:hidden h-14 w-14 flex items-center justify-center bg-brand-blue text-white rounded-xl">
+                <i data-lucide="menu"></i>
+            </button>
+        </div>
+    </nav>
+
+    <section id="home" class="parallax-hero relative min-h-[92vh] flex items-center pt-24 overflow-hidden">
+        <div class="max-w-[90rem] mx-auto px-6 relative z-10 text-white">
+            <div class="grid lg:grid-cols-12 gap-16 items-center">
+                <div class="lg:col-span-8" data-aos="fade-right" data-aos-duration="1000">
+                    <div class="inline-flex items-center gap-3 bg-white/10 backdrop-blur-lg border border-white/20 px-6 py-3 rounded-full text-xs font-bold uppercase tracking-[0.3em] mb-10 text-brand-orange">
+                        <span class="relative flex h-3 w-3">
+                            <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-brand-orange opacity-75"></span>
+                            <span class="relative inline-flex rounded-full h-3 w-3 bg-brand-orange"></span>
+                        </span>
+                        Academic Session 2026-27 is Now Live
+                    </div>
+                    <h2 class="text-7xl md:text-9xl font-extrabold mb-10 leading-[0.9] tracking-tighter font-serif">
+                        Empowering <span class="text-brand-orange relative inline-block">Minds<span class="absolute -bottom-4 left-0 w-full h-2.5 bg-brand-orange rounded-full"></span></span>, shaping Futures.
+                    </h2>
+                    <p class="text-2xl text-white/80 mb-14 max-w-3xl leading-relaxed font-light">
+                        Inspired by our visionary founders, we unite modern infrastructure with a 24-year legacy of excellent education in the heart of Thane.
+                    </p>
+                    <div class="flex flex-wrap gap-8">
+                        <a href="#contact" class="bg-brand-orange text-white px-14 py-6 rounded-2xl font-extrabold text-xl hover:scale-105 transition-transform shadow-2xl">
+                            Apply Online Now
+                        </a>
+                        <a href="#360" class="flex gap-3.5 items-center bg-white/5 border border-white/20 backdrop-blur-md px-14 py-6 rounded-2xl font-extrabold text-xl hover:bg-white/10 transition-all">
+                            <i data-lucide="view" class="w-6 h-6 text-brand-orange"></i> Virtual Tour 360
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="legacy" class="py-36 max-w-7xl mx-auto px-6">
+        <div class="grid lg:grid-cols-12 gap-20 items-center">
+            <div class="lg:col-span-6 relative" data-aos="fade-up">
+                <div class="rounded-[4rem] overflow-hidden shadow-2xl border-8 border-white transform rotate-[-2deg]">
+                    <img src="unnamed (1).jpg" alt="School Administration" class="w-full grayscale-[20%] hover:grayscale-0 transition-all duration-700">
+                </div>
+                <div class="absolute -bottom-10 -right-10 bg-brand-blue text-white p-12 rounded-[2rem] shadow-2xl">
+                    <p class="text-6xl font-black mb-1 leading-none tracking-tighter">24</p>
+                    <p class="text-xs uppercase tracking-[0.4em] font-bold opacity-60">Years of Academic <br> Excellence</p>
+                </div>
+            </div>
+            <div class="lg:col-span-6" data-aos="fade-left">
+                <h3 class="text-brand-orange font-black uppercase tracking-widest text-sm mb-4">Legacy & Leadership</h3>
+                <h2 class="text-5xl font-black text-brand-blue mb-10 leading-tight tracking-tighter">Inspiring Leadership in Thane</h2>
+                <p class="text-slate-600 text-xl mb-12 leading-relaxed font-light italic border-l-8 border-brand-orange pl-10">
+                    "Our institution stands as a testament to the belief that high-quality, disciplined education is the catalyst for personal and societal transformation."
+                </p>
+                <div class="grid sm:grid-cols-2 gap-8 font-bold text-slate-800">
+                    <span class="flex items-center gap-4 bg-white p-5 rounded-xl border border-slate-100"><i data-lucide="check-circle" class="text-green-500 w-5 h-5"></i> Experienced Faculty</span>
+                    <span class="flex items-center gap-4 bg-white p-5 rounded-xl border border-slate-100"><i data-lucide="check-circle" class="text-green-500 w-5 h-5"></i> Smart Classrooms</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="360" class="py-36 bg-brand-blue text-white rounded-[4rem] mx-3 my-8 relative overflow-hidden">
+        <div class="max-w-[90rem] mx-auto px-6">
+            <div class="text-center mb-24" data-aos="fade-up">
+                <h3 class="text-brand-orange font-black uppercase tracking-widest text-sm mb-4">Virtual Immersion</h3>
+                <h2 class="text-5xl md:text-7xl font-black mb-8 leading-tight font-serif tracking-tighter">Step Inside Our Campus, <span class="text-brand-orange">Instantly.</span></h2>
+                <p class="text-white/70 max-w-2xl mx-auto font-light leading-relaxed text-lg opacity-80">Explore our infrastructure, state-of-the-art classrooms, and dynamic learning environments through our immersive, high-definition 360° Virtual Tour.</p>
+            </div>
+            
+            <div class="relative group aspect-[21/9] rounded-[3rem] overflow-hidden border-[16px] border-white/5 shadow-2xl" data-aos="zoom-in" data-aos-duration="1000">
+                <img src="unnamed (2).jpg" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-1000" alt="360 View Placeholder">
+                <div class="absolute inset-0 bg-brand-dark/60 flex flex-col items-center justify-center p-12 text-center backdrop-blur-sm">
+                    <div class="bg-brand-orange h-28 w-28 rounded-full flex items-center justify-center text-white mb-10 group-hover:scale-110 transition shadow-2xl shadow-orange-500/30">
+                        <i data-lucide="rotate-3d" class="w-12 h-12"></i>
+                    </div>
+                    <a href="#" class="bg-white text-brand-blue px-14 py-6 rounded-2xl font-extrabold text-2xl flex items-center gap-4 hover:bg-slate-100 shadow-xl">
+                        Launch Virtual Campus Tour 360
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="gallery" class="py-36 max-w-[90rem] mx-auto px-6">
+        <div class="flex flex-col md:flex-row justify-between items-end mb-20 gap-8">
+            <div data-aos="fade-right">
+                <h2 class="text-5xl md:text-6xl font-black text-brand-blue mb-5 tracking-tighter">Explore Our Learning World</h2>
+                <p class="text-slate-500 text-lg max-w-xl">A full visual exploration of our modern classrooms, dynamic school events, and student life.</p>
+            </div>
+            <div class="flex flex-wrap gap-4 text-sm font-bold uppercase tracking-widest text-slate-700" data-aos="fade-left">
+                <button class="gallery-filter active bg-brand-blue text-white px-7 py-3 rounded-full shadow" data-filter="*">All View</button>
+                <button class="gallery-filter bg-white text-brand-blue px-7 py-3 rounded-full border border-slate-200" data-filter="classroom">Classrooms</button>
+                <button class="gallery-filter bg-white text-brand-blue px-7 py-3 rounded-full border border-slate-200" data-filter="events">Events</button>
+                <button class="gallery-filter bg-white text-brand-blue px-7 py-3 rounded-full border border-slate-200" data-filter="campus">Campus</button>
+            </div>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-6" id="gallery-grid">
+            <div class="gallery-item classroom h-80 rounded-3xl overflow-hidden shadow-xl" data-aos="fade-up" data-aos-delay="0"><img src="unnamed (2).jpg" class="w-full h-full object-cover" alt="Classroom 1"></div>
+            <div class="gallery-item classroom h-80 rounded-3xl overflow-hidden shadow-xl" data-aos="fade-up" data-aos-delay="100"><img src="unnamed (3).jpg" class="w-full h-full object-cover" alt="Classroom 2"></div>
+            
+            <div class="gallery-item campus h-80 rounded-3xl overflow-hidden shadow-xl" data-aos="fade-up" data-aos-delay="200"><img src="unnamed (1).jpg" class="w-full h-full object-cover" alt="Admin Office"></div>
+            <div class="gallery-item campus h-80 rounded-3xl overflow-hidden shadow-xl" data-aos="fade-up" data-aos-delay="300"><img src="unnamed (4).jpg" class="w-full h-full object-cover" alt="Campus Hall"></div>
+            <div class="gallery-item classroom campus h-80 rounded-3xl md:col-span-2 overflow-hidden shadow-xl" data-aos="fade-up" data-aos-delay="400"><img src="unnamed.jpg" class="w-full h-full object-cover" alt="Classroom 3"></div>
+
+            <!-- <div class="gallery-item events h-80 rounded-3xl overflow-hidden shadow-xl" data-aos="fade-up" data-aos-delay="500"><img src="2024-03-15.jpg" class="w-full h-full object-cover" alt="School Event 1"></div> -->
+            <div class="gallery-item events classroom h-80 rounded-3xl overflow-hidden shadow-xl" data-aos="fade-up" data-aos-delay="600"><img src="2024-04-06.jpg" class="w-full h-full object-cover" alt="School Event 2"></div>
+        </div>
+    </section>
+
+    <section id="contact" class="py-36 bg-slate-50">
+        <div class="max-w-7xl mx-auto px-6 grid lg:grid-cols-2 gap-24 items-center">
+            <div data-aos="fade-right">
+                <h2 class="text-6xl font-extrabold text-brand-blue mb-10 leading-tight tracking-tighter">Your Journey to Excellence Starts in Thane.</h2>
+                <div class="space-y-10">
+                    <div class="flex items-start gap-6">
+                        <div class="bg-brand-orange/10 p-6 rounded-2xl text-brand-orange shrink-0"><i data-lucide="map-pin" class="w-8 h-8"></i></div>
+                        <div><h5 class="font-bold text-2xl text-brand-blue mb-2">School Address</h5><p class="text-slate-600 text-lg leading-relaxed">523M+RW8, Shibli Nagar, Kausa, Mumbra, Thane, Maharashtra 400612</p></div>
+                    </div>
+                    <div class="flex items-center gap-6">
+                        <div class="bg-green-100 p-6 rounded-2xl text-green-700 shrink-0"><i data-lucide="phone" class="w-8 h-8"></i></div>
+                        <div><h5 class="font-bold text-2xl text-brand-blue mb-2">Office & Admission Line</h5><p class="text-slate-600 text-lg leading-relaxed">+91 9136733234</p></div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="bg-white p-14 rounded-3xl shadow-2xl border border-slate-100" data-aos="fade-left">
+                <h4 class="text-3xl font-bold text-brand-blue mb-12 flex items-center gap-4"><i data-lucide="send" class="text-brand-orange"></i> Admission Inquiry 2026</h4>
+                <form class="space-y-7">
+                    <div class="grid md:grid-cols-2 gap-7">
+                        <input type="text" placeholder="Parent/Guardian Name" class="p-6 w-full bg-slate-50 border border-slate-100 rounded-xl focus:border-brand-orange/30 focus:outline-none transition">
+                        <input type="tel" placeholder="Mobile Number" class="p-6 w-full bg-slate-50 border border-slate-100 rounded-xl focus:border-brand-orange/30 focus:outline-none transition">
+                    </div>
+                    <input type="email" placeholder="Email Address" class="p-6 w-full bg-slate-50 border border-slate-100 rounded-xl focus:border-brand-orange/30 focus:outline-none transition">
+                    <textarea rows="6" placeholder="Your Message / Inquiry Details..." class="p-6 w-full bg-slate-50 border border-slate-100 rounded-xl focus:border-brand-orange/30 focus:outline-none transition"></textarea>
+                    <button type="submit" class="w-full bg-brand-blue text-white py-6 rounded-2xl font-extrabold text-xl hover:bg-black transition-all shadow-xl shadow-blue-900/10 hover:-translate-y-1">Submit Online Inquiry</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-brand-dark text-white/70 pt-28 pb-16 mt-16 rounded-t-[5rem]">
+        <div class="max-w-[95rem] mx-auto px-6 grid md:grid-cols-4 gap-16">
+            <div class="md:col-span-2">
+                <img src="logo.jpg" class="h-24 w-24 mb-8 rounded-full border border-white/10 brightness-0 invert" alt="Footer Logo">
+                <h4 class="text-3xl font-extrabold text-white mb-6 tracking-tight">SNM School and Junior College</h4>
+                <p class="text-white/60 leading-relaxed max-w-md">Creating the leaders of tomorrow through holistic education and disciplined learning in Thane, Maharashtra. Affiliated Institution since 2002.</p>
+            </div>
+            <div class="md:col-span-2 grid grid-cols-2 gap-12 text-sm font-semibold uppercase tracking-widest text-white">
+                <ul class="space-y-4">
+                    <li><a href="#about" class="hover:text-brand-orange transition">About Legacy</a></li>
+                    <li><a href="#360" class="hover:text-brand-orange transition">Campus 360</a></li>
+                    <li><a href="#gallery" class="hover:text-brand-orange transition">Gallery</a></li>
+                </ul>
+                <ul class="space-y-4">
+                    <li><a href="#contact" class="hover:text-brand-orange transition">Contact</a></li>
+                    <li><a href="#contact" class="hover:text-brand-orange transition">Admissions</a></li>
+                    <li><a href="#" class="hover:text-brand-orange transition">Affiliation</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="max-w-[95rem] mx-auto px-6 mt-20 pt-8 border-t border-white/5 text-center text-xs uppercase tracking-[0.4em] text-white/30">
+            &copy; 2026 SNM School and Junior College. All Rights Reserved. Designed for Excellence.
+        </div>
+    </footer>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        // Start Animations
+        AOS.init({ once: true, duration: 800 });
+        
+        // Start Icons
+        lucide.createIcons();
+
+        // Advanced Multi-Media Gallery JS Filter
+        document.querySelectorAll('.gallery-filter').forEach(button => {
+            button.addEventListener('click', () => {
+                // Update buttons
+                document.querySelectorAll('.gallery-filter').forEach(b => b.classList.remove('active', 'bg-brand-blue', 'text-white'));
+                document.querySelectorAll('.gallery-filter').forEach(b => b.classList.add('bg-white', 'text-brand-blue'));
+                button.classList.add('active', 'bg-brand-blue', 'text-white');
+                button.classList.remove('bg-white', 'text-brand-blue');
+
+                const filter = button.dataset.filter;
+                document.querySelectorAll('.gallery-item').forEach(item => {
+                    if (filter === '*' || item.classList.contains(filter)) {
+                        item.classList.remove('hidden');
+                    } else {
+                        item.classList.add('hidden');
+                    }
+                });
+            });
+        });
+    </script>
+</body>
+</html>
